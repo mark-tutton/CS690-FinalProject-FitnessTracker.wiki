@@ -26,7 +26,7 @@ Back home, Yusuf flips through his notebook, looking for an old workout routine.
 
 
 # Business Requirements
-- We will create a software that helps plan and track workouts.
+- I will create a console-based program that allows users to plan and track their workouts. Users will be able to log workouts with dates and results, such as time, distance, sets, and reps, so that they can track their workout progress and consistency. 
 
 
 # Use Cases
