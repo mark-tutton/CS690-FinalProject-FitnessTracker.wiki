@@ -30,3 +30,9 @@ Back home, Yusuf flips through his notebook, looking for an old workout routine.
 
 
 # Use Cases
+- UC1: Add/remove a workout to the workout library
+- UC2: Create/remove a workout routine (grouping individual workouts)
+- UC3: View a workout routine
+- UC4: Log a completed workout 
+- UC5: View past workouts
+- UC6: Track progress and consistency
