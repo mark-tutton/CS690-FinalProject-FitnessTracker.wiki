@@ -35,13 +35,23 @@ Back home, Yusuf flips through his notebook, looking for an old workout routine.
 
 # Use Cases
 - UC1: Add/remove a workout to the workout library
-[FR1-1: User should be able to add an individual workout to the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/1)
-[FR1-2: User should be able to remove an individual workout from the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/10)
+* [FR1-1: User should be able to add an individual workout to the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/1)
+* [FR1-2: User should be able to remove an individual workout from the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/10)
+* [](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/12)
 
 - UC2: Create/remove a workout routine (grouping individual workouts into a workout routine)
-[FR2-1: User should be able to group individual workouts from the workout library so they can create a workout routine](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/11)
-> 
+* [FR2-1: User should be able to group individual workouts from the workout library so they can create a workout routine](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/11)
+* [FR2-2: User should be able to remove an existing workout routine (UC-2)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/12)
+
 - UC3: View a workout routine
+* [FR3-1: User should be able to view a list of created workout routines and select one (UC-3)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/13)
+
+
 - UC4: Log a completed workout 
+* [FR4-1: On selecting a workout routine, a user should be able to log data about the workout session (UC-4)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/14)
+
 - UC5: View past workouts
+* [FR5-1: User should be able to view a past workout session (UC-5)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/15)
+
 - UC6: Track progress and consistency
+* [FR6-1: User should be able to view stats about their workout routine (UC-6)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/16)
