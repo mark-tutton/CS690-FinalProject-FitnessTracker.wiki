@@ -25,13 +25,22 @@ On the way home, Yusuf stops by asports store to buy new resistance bands. Stand
 Back home, Yusuf flips through his notebook, looking for an old workout routine. He finds scribbled sets andrepsbut no dates or progress logs. “If I could just plan and track my workouts better, I’d stay consistent,” he sighs.
 
 
+***
+
 # Business Requirements
 - I will create a console-based program that allows users to plan and track their workouts. Users will be able to log workouts with dates and results, such as time, distance, sets, and reps, so that they can track their workout progress and consistency. 
+
+***
 
 
 # Use Cases
 - UC1: Add/remove a workout to the workout library
-- UC2: Create/remove a workout routine (grouping individual workouts)
+[FR1-1: User should be able to add an individual workout to the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/1)
+[FR1-2: User should be able to remove an individual workout from the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/10)
+
+- UC2: Create/remove a workout routine (grouping individual workouts into a workout routine)
+[FR2-1: User should be able to group individual workouts from the workout library so they can create a workout routine](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/11)
+> 
 - UC3: View a workout routine
 - UC4: Log a completed workout 
 - UC5: View past workouts
