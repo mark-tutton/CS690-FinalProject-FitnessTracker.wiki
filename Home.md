@@ -43,15 +43,22 @@ Back home, Yusuf flips through his notebook, looking for an old workout routine.
   * [FR2-1: User should be able to group individual workouts from the workout library so they can create a workout routine](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/11)
   * [FR2-2: User should be able to remove an existing workout routine (UC-2)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/12)
 
-* UC3: View a workout routine
+* UC3: Complete a routine (view/select & mark completed)
   * [FR3-1: User should be able to view a list of created workout routines and select one (UC-3)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/13)
+  * [FR3-2: User should be able to mark the selected workout routine as completed (UC-3)]() 
 
-
-* UC4: Log a completed workout 
+* UC4: Log a completed workout session
   * [FR4-1: On selecting a workout routine, a user should be able to log data about the workout session (UC-4)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/14)
+  * [FR4-2: User should be able to add notes about a session (UC-4)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/22)
 
 * UC5: View past workouts
   * [FR5-1: User should be able to view a past workout session (UC-5)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/15)
+  * [FR5-2: User should be able to filter past workout sessions by type (UC-5)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/23)
 
 * UC6: Track progress and consistency
   * [FR6-1: User should be able to view stats about their workout routine (UC-6)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/16)
+  * [FR6-2: User should be able to compare the two most recent activities by type to view progress (UC-6)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/24)
+
+# Non-Functional Requirements
+  * [NFR1-1: The UI should be simple and easy to navigate](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/19)
+  * [NFR2-1: The user should be able to log a workout session in less than 5 minutes]()
