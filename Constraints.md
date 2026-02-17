@@ -1,0 +1,2 @@
+- Console-based UI
+- .NET 10
