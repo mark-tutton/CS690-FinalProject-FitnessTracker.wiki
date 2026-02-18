@@ -6,7 +6,7 @@ Welcome to the CS690-FinalProject-FitnessTracker wiki!
 
 Yusuf wakes up and looks in the mirror. “I need to get back into a fitness routine,” he thinks, tying his sneakers for a quick jog. Halfway through, he wonders, “How far did I run last time? Should I push for more today?”
 
-He realizes hedidn’tlog his last workout and has no way of knowing ifhe’simproving.
+He realizes he didn’t log his last workout and has no way of knowing if he’s improving.
 
 **Late Morning**
 
@@ -18,11 +18,11 @@ Over lunch, Yusuf scrolls through a fitness app and feels overwhelmed by the num
 
 **Afternoon**
 
-On the way home, Yusuf stops by asports store to buy new resistance bands. Standing in the aisle, he hesitates. “What exercises can I even do with these?”hewonders. He buys them anyway but knows he might forget to use them.
+On the way home, Yusuf stops by a sports store to buy new resistance bands. Standing in the aisle, he hesitates. “What exercises can I even do with these?” he wonders. He buys them anyway but knows he might forget to use them.
 
 **Evening**
 
-Back home, Yusuf flips through his notebook, looking for an old workout routine. He finds scribbled sets andrepsbut no dates or progress logs. “If I could just plan and track my workouts better, I’d stay consistent,” he sighs.
+Back home, Yusuf flips through his notebook, looking for an old workout routine. He finds scribbled sets and reps but no dates or progress logs. “If I could just plan and track my workouts better, I’d stay consistent,” he sighs.
 
 
 ***
