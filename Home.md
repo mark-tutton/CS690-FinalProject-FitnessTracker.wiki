@@ -34,14 +34,14 @@ Back home, Yusuf flips through his notebook, looking for an old workout routine.
 
 
 # Use Cases
-* UC1: Add/remove a workout to the workout library (Priority: High)
-  * [FR1-1: User should be able to add an individual workout to the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/1)
+* UC1: Add/remove an exercise to the workout library (Priority: High)
+  * [FR1-1: User should be able to add an individual exercise to the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/1)
     * Prioritization Rationale: This FR is high priority because individual workouts make up the building blocks for workout routines.
-  * [FR1-2: User should be able to remove an individual workout from the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/10)
+  * [FR1-2: User should be able to remove an individual exercise from the workout library (UC-1)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/10)
 
 
-* UC2: Create/remove a workout routine (grouping individual workouts into a workout routine) (Priority: High)
-  * [FR2-1: User should be able to group individual workouts from the workout library so they can create a workout routine (UC-2)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/11)
+* UC2: Create/remove a workout routine (grouping individual exercises into a workout routine) (Priority: High)
+  * [FR2-1: User should be able to group individual exercises from the workout library so they can create a workout routine (UC-2)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/11)
   * [FR2-2: User should be able to remove an existing workout routine (UC-2)](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/issues/12)
 
 * UC3: Complete a routine (view/select & mark completed) (Priority: High)
