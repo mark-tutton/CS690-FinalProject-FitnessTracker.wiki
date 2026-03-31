@@ -2,7 +2,7 @@
 A console-based application for planning and tracking workout routines.
 
 ## Running The Application
-- You can follow the steps in the Deployment guide to get the application up and running in your local environment.
+- You can follow the steps in the [Deployment guide](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/wiki/Documentation#deployment-documentation) to get the application up and running in your local environment.
 
 ## Usage
 - After running `donet run` (or `dotnet FitnessTracker` if using the release version) in the project directory, you will be presented with the application's menu interface and able to interact with the application by selecting options from the menu. 
