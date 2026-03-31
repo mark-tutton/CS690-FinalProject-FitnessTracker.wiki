@@ -61,9 +61,46 @@ Routines group workouts that can be completed as part of an exercise session.
 
 ### 4. Starting a Workout
 
+1. Select a routine from the list.
+2. The exercises in the routine are displayed.
+3. Enter `y` t mark the routine as completed.
+4. Optionally enter the date/time of the workout, or leave blank to default to the current date/time.
+5. The session is saved to your workout history.
+
 ### 5. Viewing Workout History
+
+Displays all recorded workout sessions.
 
 
 # Development Documentation
+### Clone the repo
+```
+git clone https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker.git
+cd CS690-FinalProject-FitnessTracker
+```
+
+### Build the project
+```
+cd CS690FinalProjectFitnessTracker/FitnessTracker
+dotnet build
+```
+
+### Run the app
+```
+dotnet run
+```
+
+
+
+
+
 
 # Deployment Documentation
+
+### Download the Release
+1. Go to the [releases page](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/releases)
+2. Download the latest release
+3. Extract the zip
+4. Run the executable using `dotnet FitnessTracker`
+
+
