@@ -29,10 +29,12 @@ Main Menu
 ### 1. Creating / Selecting a User
 
 **Create User**
+
 - Enter a username.
 - The new user is automatically set as the current user.
 
 **Select User**
+
 - Displays a list of existing users.
 - Use the arrow keys to select a user. Press enter to confirm.
 
@@ -43,6 +45,7 @@ Main Menu
 Exercises are the building blocks of workout routines.
 
 **Add Exercise**
+
 1. Enter a name.
 2. Select a type using the arrow keys and press enter to confirm:
    - Cardio
@@ -55,10 +58,12 @@ Exercises are the building blocks of workout routines.
    - **Flexibility / Balance** — enter duration (e.g. 15 mins)
 
 **Remove Exercise**
+
 - A list of existing exercises is shown.
 - Use the arrow keys to select the exercise to remove. Press enter to confirm.
 
 **View Exercises**
+
 - Displays all existing exercises in the library.
 
 ---
@@ -68,15 +73,18 @@ Exercises are the building blocks of workout routines.
 Routines group exercises that can be completed as part of a workout session.
 
 **Create Workout Routine**
+
 1. Enter a name.
 2. List of existing exercises is shown.
 3. Use the arrow keys to navigate and space to select the exercises you want to include. Press enter to confirm.
 
 **Remove Workout Routine**
+
 - A list of existing routines is shown.
 - Use the arrow keys to select the routine to remove. Press enter to confirm.
 
 **View Workout Routines**
+
 - Displays list of routines and their exercises.
 
 ---
@@ -107,6 +115,7 @@ Displays all recorded workout sessions with date, status, and logged exercise da
 Displays an aggregated stats table grouped by workout routine.
 
 For each routine, the following totals and per-session averages are shown:
+
 - Sessions completed
 - Total sets and average sets per session
 - Total reps and average reps per session
@@ -126,21 +135,36 @@ Compare the two most recent sessions of a workout routine to view progress.
 ## Setup
 
 ### Clone the repo
+
 ```
 git clone https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker.git
 cd CS690-FinalProject-FitnessTracker
 ```
 
 ### Build the project
+
 ```
 cd CS690FinalProjectFitnessTracker/FitnessTracker
 dotnet build
 ```
 
 ### Run the app
+
 ```
 dotnet run
 ```
+
+---
+
+## Tests
+
+Tests are locatd ithe FitnessTracker.Tests directory.
+
+### Run Tests
+
+In the CS690FinalProjectFitnessTracker directory:
+
+Run `dotnet test`
 
 ---
 
