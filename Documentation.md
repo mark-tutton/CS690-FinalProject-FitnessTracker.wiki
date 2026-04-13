@@ -11,7 +11,7 @@ Follow the steps in the [Deployment guide](https://github.com/mark-tutton/CS690-
 After running `donet run` (or `dotnet FitnessTracker` if using the release version) in the project directory, you will be presented with the application's menu interface and able to interact with the application by selecting options from the menu.
 
 ```
-Welcome! No user selected
+ Welcome! No user selected
 
 Main Menu
   > Create User
@@ -112,6 +112,12 @@ For each routine, the following totals and per-session averages are shown:
 - Total reps and average reps per session
 - Total minutes and average minutes per session
 - Total distance and average distance per session
+
+### 7. Comparing Workout Sessions
+
+Compare the two most recent sessions of a workout routine to view progress.
+
+**NOTE: This feature will be implemented in Iteration 3**
 
 ---
 
