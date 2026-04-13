@@ -9,15 +9,17 @@ A console-based application for planning and tracking workout routines.
 
 
 ```
-Welcome to the Fitness Tracker, No user selected!
-1. Create User
-2. Select User
-3. Exercises Library
-4. Workout Routines Library
-5. Start Workout
-6. View Workout History
-7. View Progress and Stats
-0. Exit
+ Welcome! No user selected
+
+Main Menu                                                                                                            
+  > Create User
+    Select User                                                                                                        
+    Exercises Library                                   
+    Workout Routines Library
+    Start Workout                                                                                                      
+    View Workout History
+    View Progress and Stats                                                                                            
+    Exit 
 ```
 
 
@@ -29,47 +31,80 @@ Welcome to the Fitness Tracker, No user selected!
 
 ** Select User **
 - Displays a list of existing users.
-- Enter the number next to the user to select them.
+- Use the arrow keys to select a user. Press enter to confirm.   
 
 ### 2. Exercise Library
 
 Exercises are the building blocks of workout routines.
 
 ** Add Exercise **
-1. Enter a name
-2. Enter a description. This is used to capture info like sets, reps, or duration (e.g. 3 sets x 8 reps, 20 mins of Zone 3)
-3. Select a type:
-- 0 Cardio
-- 1 Strength
-- 2 Flexibility
-- 3 Balance
+
+Enter a name.
+Select a type using the arrow keys and press enter to confirm:                                                    
+- Cardio                                                                                                          
+- Strength                                                                                                        
+- Flexibility                                                                                                     
+- Balance    
+
+Depending on the type, you will be prompted for details:
+- Strength — enter number of sets and reps (e.g. 3 sets x 10 reps)
+- Cardio — enter distance (e.g. 2 miles) and duration (e.g. 30 mins). Optionally add interval sets and reps if it is
+an interval workout.
+- Flexibility / Balance — enter duration (e.g. 15 mins)
+
+** Remove Exercise **                                                                                                
+- A list of existing exercises is shown.                                                                             
+- Use the arrow keys to select the exercise to remove. Press enter to confirm.    
 
 ** View Exercises **
-- Displays all existing exercises in the library.
+
+Displays all existing exercises in the library.
+
 
 ### 3. Workout Routines Library
 
-Routines group workouts that can be completed as part of an exercise session.
+Routines group exercises that can be completed as part of a workout session.
 
 ** Create Workout Routine **
 1. Enter a name.
 2. List of existing exercises is shown.
-3. Enter the numbers of the exercises you want to include, separated by commas (e.g. 1, 5, 8)
+3. Use the arrow keys to navigate and space to select the exercises you want to include. Press enter to confirm.
+
+** Remove Workout Routine **                                                                                         
+- A list of existing routines is shown.               
+- Use the arrow keys to select the routine to remove. Press enter to confirm.
 
 ** View Workout Routines **
 - Displays list of routines and their exercises. 
 
 ### 4. Starting a Workout
 
-1. Select a routine from the list.
-2. The exercises in the routine are displayed.
-3. Enter `y` t mark the routine as completed.
-4. Optionally enter the date/time of the workout, or leave blank to default to the current date/time.
-5. The session is saved to your workout history.
+Select a routine from the list.
+Each exercise in the routine is shown with its prescribed details.
+Log your actual performance for each exercise:
+- Strength — enter sets and reps completed
+- Cardio — enter distance (miles) and duration (mins). If the exercise has intervals, also enter interval sets and reps.
+- Flexibility / Balance — enter duration completed
+
+Enter y to mark the session as completed.
+Optionally enter the date/time of the workout (mm/dd/yyyy hh:mm), or leave blank to use the current date/time.
+The session is saved to your workout history.
+
 
 ### 5. Viewing Workout History
 
-Displays all recorded workout sessions.
+Displays all recorded workout sessions with date, status, and logged exercise data.
+
+### 6. Viewing Progress and Stats
+
+Displays an aggregated stats table grouped by workout routine.
+
+For each routine, the following totals and per-session averages are shown:
+- Sessions completed
+- Total sets and average sets per session
+- Total reps and average reps per session
+- Total minutes and average minutes per session
+- Total distance and average distance per session
 
 
 # Development Documentation
@@ -89,10 +124,6 @@ dotnet build
 ```
 dotnet run
 ```
-
-
-
-
 
 
 # Deployment Documentation
