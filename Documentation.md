@@ -129,7 +129,7 @@ Compare the two most recent sessions of a workout routine to view progress.
 **Navigation:** Main Menu → View Progress and Stats → Compare Recent Activities
 
 1. Select an exercise type: Cardio, Strength, Flexibility, or Balance.
-2. The app fidns the two most recent completed sessions that contain exercises of the selected type.
+2. The app finds the two most recent completed sessions that contain exercises of the selected type.
 3. A table is displayed comparing aggregated totals from each session:
 
 | Metric        | Most Recent [date] | Previous [date] | Change |
@@ -189,5 +189,5 @@ Run `dotnet test`
 1. Go to the [releases page](https://github.com/mark-tutton/CS690-FinalProject-FitnessTracker/releases)
 2. Download the latest release
 3. Extract the zip
-4. cd into the FitnessTracker-v2.0.0 directory
+4. cd into the FitnessTracker-v3.0.0 directory
 5. Run the executable using `dotnet FitnessTracker.dll`
