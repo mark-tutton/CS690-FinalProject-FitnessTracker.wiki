@@ -126,7 +126,21 @@ For each routine, the following totals and per-session averages are shown:
 
 Compare the two most recent sessions of a workout routine to view progress.
 
-**NOTE: This feature will be implemented in Iteration 3**
+**Navigation:** Main Menu → View Progress and Stats → Compare Recent Activities
+
+1. Select an exercise type: Cardio, Strength, Flexibility, or Balance.
+2. The app fidns the two most recent completed sessions that contain exercises of the selected type.
+3. A table is displayed comparing aggregated totals from each session:
+
+| Metric        | Most Recent [date] | Previous [date] | Change |
+| ------------- | ------------------ | --------------- | ------ |
+| Sets          | 10                 | 9               | +1     |
+| Reps          | 120                | 108             | +12    |
+| Minutes       | 45.0               | 40.0            | +5.0   |
+| Distance (mi) | 3.1                | 2.8             | +0.3   |
+
+- Only rows with recorded data for at least one session are shown.
+- If fewer than two sessions exist for the selected type, a message is shown and you are returned to the menu.
 
 ---
 
