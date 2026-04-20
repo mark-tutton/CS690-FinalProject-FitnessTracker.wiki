@@ -99,6 +99,7 @@ Routines group exercises that can be completed as part of a workout session.
    - **Flexibility / Balance** — enter duration completed
 4. Enter `y` to mark the session as completed.
 5. Optionally enter the date/time of the workout (`mm/dd/yyyy hh:mm`), or leave blank to use the current date/time.
+6. Optionally enter notes about the session.
 
 The session is saved to your workout history.
 
