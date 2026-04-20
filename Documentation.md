@@ -109,6 +109,8 @@ The session is saved to your workout history.
 
 Displays all recorded workout sessions with date, status, and logged exercise data.
 
+- You will be presented with a filter menu that allows you to filter by exercise type.
+
 ---
 
 ### 6. Viewing Progress and Stats
